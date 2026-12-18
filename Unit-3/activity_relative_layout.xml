@@ -1,0 +1,17 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:padding="16dp">
+    <ImageView android:id="@+id/imgAvatar" android:layout_width="64dp" android:layout_height="64dp"
+        android:src="@android:drawable/sym_def_app_icon" android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true" android:contentDescription="Profile icon"/>
+    <TextView android:id="@+id/txtName" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="Aayush" android:textSize="20sp"
+        android:layout_toEndOf="@id/imgAvatar" android:layout_alignTop="@id/imgAvatar"
+        android:layout_marginStart="12dp"/>
+    <TextView android:id="@+id/txtRole" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="Android Student"
+        android:layout_below="@id/txtName" android:layout_toEndOf="@id/imgAvatar"
+        android:layout_marginStart="12dp"/>
+    <Button android:id="@+id/btnFollow" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="Follow"
+        android:layout_alignParentEnd="true" android:layout_alignTop="@id/imgAvatar"/>
+</RelativeLayout>
