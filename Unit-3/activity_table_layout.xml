@@ -1,0 +1,10 @@
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="16dp" android:stretchColumns="*">
+    <TableRow android:background="#DDE7F2">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Name" android:textStyle="bold" android:padding="10dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="City" android:textStyle="bold" android:padding="10dp"/>
+    </TableRow>
+    <TableRow><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Aayush" android:padding="10dp"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rajkot" android:padding="10dp"/></TableRow>
+    <TableRow><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Vivan" android:padding="10dp"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mumbai" android:padding="10dp"/></TableRow>
+</TableLayout>
